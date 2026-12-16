@@ -40,5 +40,20 @@
         "title": "Page Not Found",
         "description": "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
         "goHome": "Back to Home"
+    },
+    "demoNotice": {
+        "badge": "Demo Site",
+        "title": "This is a showcase portfolio",
+        "description": "You're viewing a live demo built to showcase design and development work. The content on this site is placeholder data.",
+        "points": [
+            "\"Alex Rivera\" is a fictional persona, not a real person.",
+            "Projects, clients, metrics, and testimonials are illustrative examples.",
+            "Email, phone, and social links are placeholders and are not monitored.",
+            "Please don't submit personal or sensitive information through this site."
+        ],
+        "disclaimer": "Any resemblance to real people, businesses, or products is coincidental. Third-party names and logos belong to their respective owners.",
+        "continue": "Explore the Demo",
+        "creatorCta": "Meet the Developer",
+        "creatorUrl": "https://www.anshumaan.site"
     }
 }

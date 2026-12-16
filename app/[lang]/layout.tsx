@@ -9,6 +9,7 @@ import { CustomCursor } from "@/components/layout/custom-cursor";
 import Navbar from "@/components/layout/navbar";
 import { isValidLocale } from "@/lib/i18n";
 import { notFound } from "next/navigation";
+import { DemoNoticeModal } from "@/components/modals/demo-notice-modal";
 import { getDictionary, getContents, getSharedData } from "@/lib/loaders";
 
 const syne = Syne({ subsets: ["latin"], variable: "--font-syne" });
@@ -53,6 +54,7 @@ export default async function LangLayout({
           >
             <CustomCursor />
             <Preloader />
+            <DemoNoticeModal />
             <SmoothScroll>
               <Navbar />
               {children}
