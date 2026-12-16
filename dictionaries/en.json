@@ -22,11 +22,11 @@
     "backendStack": "Backend Technologies",
     "databaseStack": "Databases & ORMs",
     "toolsStack": "Tools & Infrastructure",
-    "projectsIntro": "A collection of *websites*, *mobile apps*, and *client products* built for real people and businesses, from idea to **launch**.",
+    "projectsIntro": "Selected work: *brand sites*, *SaaS products*, and *mobile apps* crafted for startups and studios, from first sketch to **launch**.",
     "projectsScrollText": "Scroll to explore",
     "projectsEndText": "End",
-    "roadmapDescription": "A look at my journey from writing my first line of code in school to working with clients and companies as a freelancer.",
-    "contactIntroText": "Have a project in mind? Let's build something great together.",
+    "roadmapDescription": "From hand-coding fan sites to leading frontend for venture-backed products, a quick look at how I got here.",
+    "contactIntroText": "Got an idea worth building? Let's make it unforgettable.",
     "sendEmail": "Send an Email",
     "directLine": "Direct Line",
     "allRightsReserved": "All rights reserved.",
@@ -40,5 +40,20 @@
         "title": "Page Not Found",
         "description": "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
         "goHome": "Back to Home"
+    },
+    "demoNotice": {
+        "badge": "Demo Site",
+        "title": "This is a showcase portfolio",
+        "description": "You're viewing a live demo built to showcase design and development work. The content on this site is placeholder data.",
+        "points": [
+            "\"Alex Rivera\" is a fictional persona, not a real person.",
+            "Projects, clients, metrics, and testimonials are illustrative examples.",
+            "Email, phone, and social links are placeholders and are not monitored.",
+            "Please don't submit personal or sensitive information through this site."
+        ],
+        "disclaimer": "Any resemblance to real people, businesses, or products is coincidental. Third-party names and logos belong to their respective owners.",
+        "continue": "Explore the Demo",
+        "creatorCta": "Meet the Developer",
+        "creatorUrl": "https://www.anshumaan.site"
     }
 }

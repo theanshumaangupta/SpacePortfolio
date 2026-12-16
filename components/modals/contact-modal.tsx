@@ -76,7 +76,7 @@ export function ContactModal({ open, onOpenChange }: ContactModalProps) {
                                 <Phone className="w-3.5 h-3.5 text-foreground" />
                             </div>
                             <span className="text-foreground tracking-wide font-medium text-sm group-hover:text-background transition-colors duration-500">
-                                WhatsApp: +91 8858684812
+                                WhatsApp: {content.contact.phone}
                             </span>
                         </a>
                     </div>

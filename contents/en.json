@@ -1,94 +1,161 @@
 {
+    "profile": {
+        "firstName": "ALEX",
+        "lastName": "RIVERA",
+        "role": "Creative Developer"
+    },
     "about": {
-        "intro": "I'm a *Software Engineer* who builds **web and mobile applications**.",
-        "description": "I work with clients and companies to turn ideas into working products. I've delivered **30+ projects** across industries, focused on building **reliable**, **scalable**, and **practical** solutions.",
-        "full": "Hi, I'm **Anshumaan Gupta**, a Software Engineer and freelance developer.\n\nI started coding in high school out of curiosity, and since then I've delivered **30+ projects** for individual clients, businesses, and companies in fintech, security, and digital agencies.\n\nI build *web* and *mobile* applications, from small client websites to larger business tools and platforms. I care about making things that actually work well for the people using them.\n\nI'm comfortable working across the full stack: frontend, backend, databases, and deployment.\n\n**TODO:** Expand this section with more personal detail, tech specialties, what you enjoy building, work philosophy, etc."
+        "intro": "I'm a *Creative Developer* who crafts **immersive web experiences**.",
+        "description": "I partner with startups, studios, and brands to design and ship fast, animated, accessible products. **40+ launches** across SaaS, e-commerce, and fintech, built to be **beautiful**, **performant**, and **easy to maintain**.",
+        "full": "Hi, I'm **Alex Rivera**, a creative developer working at the intersection of design and engineering.\n\nI wrote my first line of code building fan sites as a teenager, and never stopped. Today I help teams turn rough ideas into polished products, from marketing sites with *award-worthy motion* to *data-heavy dashboards* and *mobile apps*.\n\nMy sweet spot is the frontend: interaction design, animation systems, and design systems that scale. I'm equally comfortable on the backend wiring up APIs, databases, and deployment pipelines.\n\nWhen I'm not shipping, I'm sketching layouts, contributing to open source, or chasing the perfect espresso.\n\n*Note: Alex Rivera is a fictional persona used to demo this portfolio template.*"
     },
     "manifesto": [
-        "RADICAL TRANSPARENCY",
-        "INTENTIONAL MINIMALISM",
-        "ARCHITECTURAL INTEGRITY",
-        "FIRST PRINCIPLES THINKING",
-        "PERFORMANCE WITHOUT COMPROMISE",
-        "SCALABLE VISION"
+        "DESIGN WITH INTENT",
+        "MOTION WITH MEANING",
+        "PERFORMANCE IS A FEATURE",
+        "ACCESSIBLE BY DEFAULT",
+        "SHIP, MEASURE, ITERATE",
+        "DETAILS MAKE THE DESIGN"
     ],
     "projects": [
         {
             "id": "1",
-            "title": "Basic",
-            "category": "Web Development",
+            "title": "Harvest & Co.",
+            "category": "Brand Website",
             "year": "2026",
-            "description": "A clean, responsive frontend website built with modern UI design, structured architecture, and smooth interactive elements.",
+            "description": "A playful brand site for a century-old wholesale grocery supplier. Hand-drawn mascots, a bold retro type system, and a product catalogue that lets retailers send bulk enquiries straight to WhatsApp.",
             "image": "/projects/Basic.png",
+            "demo": "https://example.com",
+            "repo": "https://github.com",
             "stack": [
-                "HTML/CSS",
-                "JavaScript",
                 "React",
+                "Tailwind CSS",
+                "Framer Motion",
                 "Responsive Design"
             ]
         },
         {
             "id": "2",
-            "title": "Standard",
-            "category": "Frontend Experience",
+            "title": "Woolhaus",
+            "category": "E-commerce",
             "year": "2026",
-            "description": "A feature-rich frontend website showcasing interactive components, smooth micro-interactions, and dynamic layout structure.",
+            "description": "A cozy storefront for a knitwear label. Editorial product stories, a lightning-fast cart, and image-first layouts that lifted conversion by 32% in the first quarter after launch.",
             "image": "/projects/Standard.png",
+            "demo": "https://example.com",
             "stack": [
                 "Next.js",
                 "TypeScript",
+                "Shopify Storefront API",
                 "Tailwind CSS",
-                "UI Components",
                 "Framer Motion"
             ]
         },
         {
             "id": "3",
-            "title": "Advanced",
-            "category": "Premium Experience",
-            "year": "2026",
-            "description": "A frontend premium website built with smooth animations, top-level transitions, immersive visual effects, and high-performance interactive motion design.",
+            "title": "Marq Studio",
+            "category": "Personal Brand",
+            "year": "2025",
+            "description": "An oversized-type portfolio for a design educator. Scroll-driven reveals, cinematic page transitions, and a CMS-backed talks archive, all scoring 95+ on Lighthouse.",
             "image": "/projects/Advanced.png",
+            "demo": "https://example.com",
+            "repo": "https://github.com",
             "stack": [
                 "Next.js",
                 "TypeScript",
-                "Tailwind CSS",
-                "Framer Motion",
-                "Custom Animations",
+                "GSAP",
+                "Sanity CMS",
                 "Page Transitions"
+            ]
+        },
+        {
+            "id": "4",
+            "title": "Pulse Analytics",
+            "category": "SaaS Dashboard",
+            "year": "2025",
+            "description": "A real-time analytics dashboard for product teams. Streaming charts, saved views, and role-based access, handling 2M+ events a day with sub-second queries.",
+            "image": "/projects/pulse-analytics.webp",
+            "demo": "https://example.com",
+            "stack": [
+                "Next.js",
+                "Node.js",
+                "PostgreSQL",
+                "Prisma",
+                "WebSockets"
+            ]
+        },
+        {
+            "id": "5",
+            "title": "Orbit",
+            "category": "Mobile App",
+            "year": "2024",
+            "description": "A habit and focus tracker for iOS and Android. Gentle streaks, offline-first sync, and a widget-friendly design that earned a 4.8 rating from 10k+ users.",
+            "image": "/projects/orbit-mobile.webp",
+            "demo": "https://example.com",
+            "stack": [
+                "React Native",
+                "TypeScript",
+                "Expo",
+                "MongoDB"
+            ]
+        },
+        {
+            "id": "6",
+            "title": "Terra Pay",
+            "category": "Fintech Platform",
+            "year": "2024",
+            "description": "A merchant payments portal with invoicing, payouts, and fraud alerts. Rebuilt the legacy PHP admin into a typed, tested API and a modern UI used by 3,000+ merchants.",
+            "image": "/projects/terra-api.webp",
+            "repo": "https://github.com",
+            "stack": [
+                "React",
+                "Node.js",
+                "PostgreSQL",
+                "Docker",
+                "REST API"
             ]
         }
     ],
     "roadmap": [
         {
             "id": "01",
-            "year": "2020",
-            "description": "I was introduced to coding in high school. Curiosity turned into a habit, and I started learning how software is built.",
+            "year": "2018",
+            "description": "Built my first websites for friends and local clubs. Learned HTML, CSS, and JavaScript by taking apart sites I admired.",
             "stack": [
-                "Programming Basics",
                 "HTML",
-                "CSS"
+                "CSS",
+                "JavaScript"
             ]
         },
         {
             "id": "02",
-            "year": "2021",
-            "description": "I started freelancing and built my first website for a school. That project kicked off my journey as a freelance developer.",
+            "year": "2020",
+            "description": "Started freelancing full-time. Shipped brand sites and small stores for local businesses and fell in love with motion design on the web.",
             "stack": [
-                "Web Development",
-                "Freelance"
+                "React",
+                "Freelance",
+                "UI Animation"
             ]
         },
         {
             "id": "03",
-            "year": "2026",
-            "description": "Over the years I've worked with 20+ individual clients, 10+ businesses and merchants, and 5+ corporate companies across fintech, security, and agencies, delivering 30+ projects in total as a freelance developer.",
+            "year": "2022",
+            "description": "Joined a product studio as a frontend lead, building design systems and SaaS dashboards for venture-backed startups.",
             "stack": [
-                "Individual Clients",
-                "Merchants",
-                "Companies",
+                "Next.js",
+                "TypeScript",
+                "Design Systems"
+            ]
+        },
+        {
+            "id": "04",
+            "year": "2026",
+            "description": "Independent again, partnering with studios and brands worldwide. 40+ launches across SaaS, e-commerce, fintech, and mobile.",
+            "stack": [
+                "Startups",
+                "Studios",
+                "E-commerce",
                 "Fintech",
-                "Agencies"
+                "Mobile"
             ]
         }
     ]

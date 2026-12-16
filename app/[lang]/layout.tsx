@@ -9,14 +9,15 @@ import { CustomCursor } from "@/components/layout/custom-cursor";
 import Navbar from "@/components/layout/navbar";
 import { isValidLocale } from "@/lib/i18n";
 import { notFound } from "next/navigation";
+import { DemoNoticeModal } from "@/components/modals/demo-notice-modal";
 import { getDictionary, getContents, getSharedData } from "@/lib/loaders";
 
 const syne = Syne({ subsets: ["latin"], variable: "--font-syne" });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Anshumaan Gupta | Software Engineer",
-  description: "Software Engineer who builds web and mobile applications. 30+ projects delivered.",
+  title: "Alex Rivera | Creative Developer",
+  description: "Creative developer crafting immersive web experiences. 40+ launches across SaaS, e-commerce, and fintech.",
 };
 
 export function generateStaticParams() {
@@ -53,6 +54,7 @@ export default async function LangLayout({
           >
             <CustomCursor />
             <Preloader />
+            <DemoNoticeModal />
             <SmoothScroll>
               <Navbar />
               {children}

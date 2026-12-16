@@ -1,27 +1,27 @@
 {
     "contact": {
-        "location": "India",
-        "email": "business.anshumaan@gmail.com",
-        "phone": "+91 7068730584",
-        "whatsapp": "https://wa.me/918858684812?text=Hey%20Anshumaan%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20connect!",
-        "website": "www.anshumaan.site"
+        "location": "Remote / Worldwide",
+        "email": "hello@example.com",
+        "phone": "+1 (555) 010-2468",
+        "whatsapp": "https://wa.me/15550102468?text=Hi%20Alex%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect!",
+        "website": "www.example.com"
     },
     "social": [
         {
-            "label": "WhatsApp",
-            "href": "https://wa.me/918858684812?text=Hey%20Anshumaan%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20connect!"
+            "label": "GitHub",
+            "href": "https://github.com"
+        },
+        {
+            "label": "LinkedIn",
+            "href": "https://www.linkedin.com"
+        },
+        {
+            "label": "Dribbble",
+            "href": "https://dribbble.com"
         },
         {
             "label": "Website",
-            "href": "https://www.anshumaan.site"
-        },
-        {
-            "label": "GitHub",
-            "href": "https://github.com/theanshumaangupta"
-        },
-        {
-            "label": "Instagram",
-            "href": "https://instagram.com/heyanshumaan"
+            "href": "https://www.example.com"
         }
     ],
     "stack": {
