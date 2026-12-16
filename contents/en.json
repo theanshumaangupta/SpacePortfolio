@@ -1,0 +1,95 @@
+{
+    "about": {
+        "intro": "I'm a *Software Engineer* who builds **web and mobile applications**.",
+        "description": "I work with clients and companies to turn ideas into working products. I've delivered **30+ projects** across industries, focused on building **reliable**, **scalable**, and **practical** solutions.",
+        "full": "Hi, I'm **Anshumaan Gupta**, a Software Engineer and freelance developer.\n\nI started coding in high school out of curiosity, and since then I've delivered **30+ projects** for individual clients, businesses, and companies in fintech, security, and digital agencies.\n\nI build *web* and *mobile* applications, from small client websites to larger business tools and platforms. I care about making things that actually work well for the people using them.\n\nI'm comfortable working across the full stack: frontend, backend, databases, and deployment.\n\n**TODO:** Expand this section with more personal detail, tech specialties, what you enjoy building, work philosophy, etc."
+    },
+    "manifesto": [
+        "RADICAL TRANSPARENCY",
+        "INTENTIONAL MINIMALISM",
+        "ARCHITECTURAL INTEGRITY",
+        "FIRST PRINCIPLES THINKING",
+        "PERFORMANCE WITHOUT COMPROMISE",
+        "SCALABLE VISION"
+    ],
+    "projects": [
+        {
+            "id": "1",
+            "title": "Basic",
+            "category": "Web Development",
+            "year": "2026",
+            "description": "A clean, responsive frontend website built with modern UI design, structured architecture, and smooth interactive elements.",
+            "image": "/projects/Basic.png",
+            "stack": [
+                "HTML/CSS",
+                "JavaScript",
+                "React",
+                "Responsive Design"
+            ]
+        },
+        {
+            "id": "2",
+            "title": "Standard",
+            "category": "Frontend Experience",
+            "year": "2026",
+            "description": "A feature-rich frontend website showcasing interactive components, smooth micro-interactions, and dynamic layout structure.",
+            "image": "/projects/Standard.png",
+            "stack": [
+                "Next.js",
+                "TypeScript",
+                "Tailwind CSS",
+                "UI Components",
+                "Framer Motion"
+            ]
+        },
+        {
+            "id": "3",
+            "title": "Advanced",
+            "category": "Premium Experience",
+            "year": "2026",
+            "description": "A frontend premium website built with smooth animations, top-level transitions, immersive visual effects, and high-performance interactive motion design.",
+            "image": "/projects/Advanced.png",
+            "stack": [
+                "Next.js",
+                "TypeScript",
+                "Tailwind CSS",
+                "Framer Motion",
+                "Custom Animations",
+                "Page Transitions"
+            ]
+        }
+    ],
+    "roadmap": [
+        {
+            "id": "01",
+            "year": "2020",
+            "description": "I was introduced to coding in high school. Curiosity turned into a habit, and I started learning how software is built.",
+            "stack": [
+                "Programming Basics",
+                "HTML",
+                "CSS"
+            ]
+        },
+        {
+            "id": "02",
+            "year": "2021",
+            "description": "I started freelancing and built my first website for a school. That project kicked off my journey as a freelance developer.",
+            "stack": [
+                "Web Development",
+                "Freelance"
+            ]
+        },
+        {
+            "id": "03",
+            "year": "2026",
+            "description": "Over the years I've worked with 20+ individual clients, 10+ businesses and merchants, and 5+ corporate companies across fintech, security, and agencies, delivering 30+ projects in total as a freelance developer.",
+            "stack": [
+                "Individual Clients",
+                "Merchants",
+                "Companies",
+                "Fintech",
+                "Agencies"
+            ]
+        }
+    ]
+}

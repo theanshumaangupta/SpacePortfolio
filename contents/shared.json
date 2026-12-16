@@ -1,0 +1,119 @@
+{
+    "contact": {
+        "location": "India",
+        "email": "business.anshumaan@gmail.com",
+        "phone": "+91 7068730584",
+        "whatsapp": "https://wa.me/918858684812?text=Hey%20Anshumaan%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20connect!",
+        "website": "www.anshumaan.site"
+    },
+    "social": [
+        {
+            "label": "WhatsApp",
+            "href": "https://wa.me/918858684812?text=Hey%20Anshumaan%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20connect!"
+        },
+        {
+            "label": "Website",
+            "href": "https://www.anshumaan.site"
+        },
+        {
+            "label": "GitHub",
+            "href": "https://github.com/theanshumaangupta"
+        },
+        {
+            "label": "Instagram",
+            "href": "https://instagram.com/heyanshumaan"
+        }
+    ],
+    "stack": {
+        "frontend": [
+            {
+                "name": "React",
+                "icon": "/stack/react.svg",
+                "featured": true
+            },
+            {
+                "name": "Next.js",
+                "icon": "/stack/nextjs.svg",
+                "featured": true
+            },
+            {
+                "name": "Tailwind CSS",
+                "icon": "/stack/tailwindcss.svg",
+                "featured": true
+            },
+            {
+                "name": "Bootstrap",
+                "icon": "/stack/bootstrap.svg"
+            },
+            {
+                "name": "Framer Motion",
+                "icon": "/stack/framermotion.svg"
+            },
+            {
+                "name": "TypeScript",
+                "icon": "/stack/typescript.svg"
+            },
+            {
+                "name": "JavaScript",
+                "icon": "/stack/javascript.svg"
+            },
+            {
+                "name": "HTML5",
+                "icon": "/stack/html5.svg"
+            },
+            {
+                "name": "CSS3",
+                "icon": "/stack/css3.svg"
+            }
+        ],
+        "backend": [
+            {
+                "name": "Node.js",
+                "icon": "/stack/nodejs.svg",
+                "featured": true
+            },
+            {
+                "name": "PHP",
+                "icon": "/stack/php.svg"
+            },
+            {
+                "name": "Python",
+                "icon": "/stack/python.svg"
+            },
+            {
+                "name": "C#",
+                "icon": "/stack/csharp.svg"
+            }
+        ],
+        "database": [
+            {
+                "name": "PostgreSQL",
+                "icon": "/stack/postgresql.svg",
+                "featured": true
+            },
+            {
+                "name": "MySQL",
+                "icon": "/stack/mysql.svg",
+                "featured": true
+            },
+            {
+                "name": "MongoDB",
+                "icon": "/stack/mongodb.svg"
+            },
+            {
+                "name": "Prisma",
+                "icon": "/stack/prisma.svg"
+            }
+        ],
+        "tools": [
+            {
+                "name": "Git",
+                "icon": "/stack/git.svg"
+            },
+            {
+                "name": "Vercel",
+                "icon": "/stack/vercel.svg"
+            }
+        ]
+    }
+}
