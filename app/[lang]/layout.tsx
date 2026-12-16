@@ -15,8 +15,8 @@ const syne = Syne({ subsets: ["latin"], variable: "--font-syne" });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Anshumaan Gupta | Software Engineer",
-  description: "Software Engineer who builds web and mobile applications. 30+ projects delivered.",
+  title: "Alex Rivera | Creative Developer",
+  description: "Creative developer crafting immersive web experiences. 40+ launches across SaaS, e-commerce, and fintech.",
 };
 
 export function generateStaticParams() {

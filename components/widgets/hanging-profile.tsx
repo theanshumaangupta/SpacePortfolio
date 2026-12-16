@@ -2,8 +2,10 @@
 
 import { useEffect, useRef } from "react";
 import { User } from "lucide-react";
+import { useLanguage } from "@/providers/language-provider";
 
 export function HangingProfile() {
+  const { content } = useLanguage();
   const boxRef = useRef<HTMLDivElement>(null);
   const ropeRef = useRef<SVGLineElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -171,10 +173,10 @@ export function HangingProfile() {
         </div>
         <div className="flex flex-col items-center gap-1 pointer-events-none">
           <span className="text-xs font-bold tracking-[0.2em] text-foreground/80">
-            ANSHUMAAN
+            {content.profile.firstName}
           </span>
           <span className="text-[10px] uppercase tracking-wider text-muted-foreground">
-            Software Engineer
+            {content.profile.role}
           </span>
         </div>
 

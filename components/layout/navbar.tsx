@@ -9,7 +9,7 @@ import { useLanguage } from "@/providers/language-provider";
 import { useLenis } from "@/providers/smooth-scroll-provider";
 
 export default function Navbar() {
-  const { dict } = useLanguage();
+  const { dict, content } = useLanguage();
   const lenis = useLenis();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -152,7 +152,7 @@ export default function Navbar() {
           className="relative z-110 flex items-center gap-2 group"
         >
           <span className="text-xl sm:text-2xl font-black tracking-tighter uppercase text-foreground transition-all duration-300 group-hover:opacity-70">
-          ANSHUMAAN
+          {content.profile.firstName}
           </span>
         </Link>
 
